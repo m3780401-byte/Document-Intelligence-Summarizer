@@ -1,0 +1,2 @@
+
+Python is a popular programming language used in data science, automation, and web development. Data analysts use Python to clean, process, and analyze data. SQL is used to manage databases and retrieve information. Excel helps organize data and create reports. Machine learning allows computers to learn patterns from data. Communication and problem-solving are important skills for every data analyst. Python libraries such as Pandas and NumPy make data analysis easier.
